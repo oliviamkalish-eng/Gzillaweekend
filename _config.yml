@@ -27,7 +27,7 @@ description: "Godzilla Weekend at the Bloomngton Convention Center, June 10th-12
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: idaho; history; inland northwest
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: Beth Bredlau
 
 ##########
 # COLLECTION SETTINGS
@@ -50,7 +50,7 @@ metadata: demo-compoundobjects-metadata
 #
 # Enter name and link for your organization (replacing the name and links below)
 # These values will be used in attribution and data 
-organization-name: "Center for Digital Inquiry and Learning (CDIL)"
+organization-name: "GodzillainBloomington INC"
 organization-link: https://cdil.lib.uidaho.edu/
 # Add logo image links if you would like them to appear in banner and footer. Delete or leave blank to remove logos.
 organization-logo-banner: https://www.lib.uidaho.edu/collectionbuilder/cdil-black.png
