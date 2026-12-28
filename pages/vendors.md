@@ -1,6 +1,6 @@
 ---
 title: Vendors
-layout: vendors
+layout: page
 permalink: /vendors.html
 ---
 
