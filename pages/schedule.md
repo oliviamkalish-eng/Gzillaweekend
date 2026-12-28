@@ -1,5 +1,5 @@
 ---
 title: 2027 Schedule
-layout: page
+layout: default
 permalink: /schedule.html
 ---
