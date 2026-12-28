@@ -67,7 +67,7 @@ credits: true
   <div class="profile-role">President</div>
   <h2 class="profile-name">Beth Bredlau</h2>
 
-  <img src="/assets/img/beth-profile.png" alt="Photo of Beth Bredlau" class="about-image">
+  <img src="{{ '/assets/img/beth-profile.png' | relative_url }}" alt="Photo of Beth Bredlau" class="about-image">
 
   <p>
     Beth Bredlau is a PhD Student at Indiana University, earning her doctorate in Media Studies.
