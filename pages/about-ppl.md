@@ -93,7 +93,6 @@ permalink: /about-ppl.html
 
 <section class="mission-section">
   <div class="mission-label">Our Mission</div>
-  <h2 class="mission-heading">Mission Statement</h2>
   <p>
     GODZILLAINBLOOMINGTON INC is a Southern Indiana Arts nonprofit dedicated to educating,
     informing and entertaining the public through public events. We believe in fostering
