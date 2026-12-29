@@ -76,7 +76,7 @@ permalink: /about-ppl.html
   </p>
   <p>
     She founded her nonprofit in 2026, with a mission to make Bloomington Indiana a new Midwest
-    hub for fan events. The 2027 event, MECHA METAL GEST 2027, will be the most ambitious event
+    hub for fan events. The 2027 event, MECHA METAL FEST 2027, will be the most ambitious event
     yet, with an expanded artists alley, speakers, dancers, film and more!
   </p>
   <p>
