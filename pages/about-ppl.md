@@ -7,7 +7,10 @@ permalink: /about-ppl.html
 <style>
   .about-container {
     max-width: 800px;
-    margin: 0 auto;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: auto;     /* Aligns the container block to the right */
     line-height: 1.6;
   }
 
@@ -52,6 +55,10 @@ permalink: /about-ppl.html
   }
 
   @media (max-width: 600px) {
+    .about-container {
+      margin-left: 0;      /* Full width on small screens */
+    }
+
     .about-image {
       float: none;
       display: block;
@@ -83,4 +90,5 @@ permalink: /about-ppl.html
     Outside of Bloomington, Beth speaks at fan conventions and academic conferences about popular
     culture, with topics ranging from Dracula to Godzilla.
   </p>
+</div>
 </div>
