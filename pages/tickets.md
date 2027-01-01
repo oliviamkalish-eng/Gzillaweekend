@@ -3,11 +3,6 @@ title: tickets
 layout: default
 permalink: /tickets.html
 ---
----
-title: tickets
-layout: default
-permalink: /tickets.html
----
 
 # Tickets
 
@@ -118,28 +113,6 @@ Displayed prices include required charges, items and fees
       <tbody>
         <tr>
           <td>
-            <div class="tier-name">Day Pass</div>
-            <div class="tier-meta">Single-day entry</div>
-          </td>
-          <td class="tier-details">
-            <p>This day pass gives you access to our event, including its events, from opening to closing. Your ticket will be scanned at the entrance, and you will either get a wristband or a hand stamp.</p>
-            <p>This includes: movie theater, stage area, artists' alley, and more.</p>
-          </td>
-          <td class="price-cell">$30.95</td>
-          <td>
-            <a
-              class="buy-btn"
-              href="https://buy.events.com/r/en_US/event/1121634/details"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy Tickets
-            </a>
-          </td>
-        </tr>
-
-        <tr>
-          <td>
             <div class="tier-name">Weekend Pass</div>
             <div class="tier-meta">Both days</div>
           </td>
@@ -170,6 +143,28 @@ Displayed prices include required charges, items and fees
             <p>Please check in with your children on the day of, so we can tally and give them either a wristband or a hand stamp.</p>
           </td>
           <td class="price-cell">$0.00</td>
+          <td>
+            <a
+              class="buy-btn"
+              href="https://buy.events.com/r/en_US/event/1121634/details"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Buy Tickets
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <div class="tier-name">Day Pass</div>
+            <div class="tier-meta">Single-day entry</div>
+          </td>
+          <td class="tier-details">
+            <p>This day pass gives you access to our event, including its events, from opening to closing. Your ticket will be scanned at the entrance, and you will either get a wristband or a hand stamp.</p>
+            <p>This includes: movie theater, stage area, artists' alley, and more.</p>
+          </td>
+          <td class="price-cell">$30.95</td>
           <td>
             <a
               class="buy-btn"
