@@ -1,5 +1,6 @@
 display_name,stub,dropdown_parent
 Home,/,
+BUY TICKETS,tickets.html,
 Schedule,schedule.html,
 Vendors,vendors.html,
 Get Involved,getinvolved.html,
