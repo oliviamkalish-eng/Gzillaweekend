@@ -154,29 +154,8 @@ Displayed prices include required charges, items and fees
             </a>
           </td>
         </tr>
-
-        <tr>
-          <td>
-            <div class="tier-name">Day Pass</div>
-            <div class="tier-meta">Single-day entry</div>
-          </td>
-          <td class="tier-details">
-            <p>This day pass gives you access to our event, including its events, from opening to closing. Your ticket will be scanned at the entrance, and you will either get a wristband or a hand stamp.</p>
-            <p>This includes: movie theater, stage area, artists' alley, and more.</p>
-          </td>
-          <td class="price-cell">$30.95</td>
-          <td>
-            <a
-              class="buy-btn"
-              href="https://buy.events.com/r/en_US/event/1121634/details"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy Tickets
-            </a>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</div>
+| *Ticket Tier* | *Details & Check-In* | *Price* | *Action* |
+| ----- | ----- | ----- | ----- |
+| **Weekend Pass**<br>Both days | This weekend pass gives you unlimited entry to the event on both days, a custom lanyard, and access to all events.<br><br>This includes: the movie theater, artists' alley, stage area, workshops, art gallery, and more. When you check in, the desk will give you your items. | **$51.95** | [Buy Tickets](https://buy.events.com/r/en_US/event/1121634/details) |
+| **Children under 10 ticket**<br>Ages under 10 • Both days | Children under 10 years old get in free on both days. This is because kids deserve to have fun.<br><br>Please check in with your children on the day of, so we can tally and give them either a wristband or a hand stamp | **$0.00** | [Buy Tickets](https://buy.events.com/r/en_US/event/1121634/details) |
+| **Day Pass**<br>Single-day entry | This day pass gives you access to our event, including its events, from opening to closing. Your ticket will be scanned at the entrance, and you will either get a wristband or a hand stamp.<br><br>This includes: movie theater, stage area, artists' alley, and more. | **$30.95** | [Buy Tickets](https://buy.events.com/r/en_US/event/1121634/details) |
